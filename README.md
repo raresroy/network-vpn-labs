@@ -33,9 +33,9 @@ Las direcciones 8.8.x.x simulan la red pública dentro del laboratorio.
 
 | Laboratorio | Qué demuestra | Guía |
 |---|---|---|
-| GRE | Enlace virtual con OSPF, sin cifrado | [Ver guía](laboratorio_gre_ospf.md) |
-| IPsec site-to-site | Cifrado del tráfico entre dos LAN, sin interfaz de túnel | [Ver guía](laboratorio_ipsec_vpn.md) |
-| GRE over IPsec | Enrutamiento dinámico y cifrado combinados | [Ver guía](laboratorio_gre_over_ipsec.md) |
+| GRE | Enlace virtual con OSPF, sin cifrado | [Ver guía](GRE%20tunnel/laboratorio_gre_ospf.md) |
+| IPsec site-to-site | Cifrado del tráfico entre dos LAN, sin interfaz de túnel | [Ver guía](IPsec%20VPN%20tunnel/laboratorio_ipsec_vpn.md) |
+| GRE over IPsec | Enrutamiento dinámico y cifrado combinados | [Ver guía](GRE%20over%20IPsec/laboratorio_gre_over_ipsec.md) |
 
 ## Requisitos
 
