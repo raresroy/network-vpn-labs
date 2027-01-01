@@ -1,0 +1,21 @@
+<svg width="467" height="344"><text font-family="TypeWriter" font-size="10.0" font-weight="bold" fill="#dfe1e2" fill-opacity="1.0">Tareas:
+1) Configurar las interfaces de los routers ISP (ISP1, ISP2 e ISP3)
+   y de los routers de cliente (C1 y C2) con direcciones IP estáticas.
+2) Configurar OSPF en los routers ISP para comunicar las redes
+   8.8.8.0/24, 8.8.9.0/24, 8.8.10.0/24 y 8.8.11.0/24.
+3) Configurar en C1 y C2 una ruta por defecto hacia su ISP.
+4) Asignar direcciones IP estáticas a las VPCS (PC1 y PC2).
+5) Configurar un túnel GRE entre C1 y C2 (red 172.16.0.0/30) para que
+   PC1 y PC2 se comuniquen usando direcciones RFC 1918.
+6) Usar OSPF sobre el túnel GRE para anunciar las redes de cliente
+   10.1.1.0/24 y 10.1.2.0/24.
+7) Verificación:
+   - C1 y C2 pueden hacerse ping entre sus interfaces e0.
+   - C1 y C2 forman vecindad OSPF a través del túnel.
+   - PC1 y PC2 pueden hacerse ping entre sí.
+
+Detalles del laboratorio:
+- Simulador: GNS3
+- Dispositivos utilizados:
+  - 5 routers Cisco (ISP1, ISP2, ISP3, C1 y C2)
+  - 2 VPCS (PC1 y PC2)</text></svg>

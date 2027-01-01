@@ -1,0 +1,1032 @@
+{
+    "auto_close": false,
+    "auto_open": false,
+    "auto_start": false,
+    "drawing_grid_size": 25,
+    "grid_size": 75,
+    "name": "GRE TUNNEL",
+    "project_id": "690de3d8-ea88-406a-a980-d7d79bc95e7f",
+    "revision": 9,
+    "scene_height": 1000,
+    "scene_width": 2000,
+    "show_grid": false,
+    "show_interface_labels": false,
+    "show_layers": false,
+    "snap_to_grid": false,
+    "supplier": null,
+    "topology": {
+        "computes": [],
+        "drawings": [
+            {
+                "drawing_id": "61f34f78-ace2-49d8-9e3b-370f98a2fd09",
+                "locked": false,
+                "rotation": 0,
+                "svg": "<svg width=\"28\" height=\"24\"><text font-family=\"TypeWriter\" font-size=\"10.0\" font-weight=\"bold\" fill=\"#dfe1e2\" fill-opacity=\"1.0\">e0 </text></svg>",
+                "x": -151,
+                "y": -87,
+                "z": 2
+            },
+            {
+                "drawing_id": "7cd09c56-b86e-48e8-b7ba-02cbdcdeaeb0",
+                "locked": false,
+                "rotation": 0,
+                "svg": "<svg width=\"28\" height=\"24\"><text font-family=\"TypeWriter\" font-size=\"10.0\" font-weight=\"bold\" fill=\"#dfe1e2\" fill-opacity=\"1.0\">e0 </text></svg>",
+                "x": -21,
+                "y": -160,
+                "z": 2
+            },
+            {
+                "drawing_id": "ca744ff4-aead-4a4a-8a97-29efcab856f6",
+                "locked": false,
+                "rotation": 0,
+                "svg": "<svg width=\"28\" height=\"24\"><text font-family=\"TypeWriter\" font-size=\"10.0\" font-weight=\"bold\" fill=\"#dfe1e2\" fill-opacity=\"1.0\">e1 </text></svg>",
+                "x": 63,
+                "y": -160,
+                "z": 2
+            },
+            {
+                "drawing_id": "b6b7d357-fd75-4fbc-a1a6-3d3204ed3cb4",
+                "locked": false,
+                "rotation": 0,
+                "svg": "<svg width=\"28\" height=\"24\"><text font-family=\"TypeWriter\" font-size=\"10.0\" font-weight=\"bold\" fill=\"#dfe1e2\" fill-opacity=\"1.0\">e0 </text></svg>",
+                "x": 217,
+                "y": -78,
+                "z": 2
+            },
+            {
+                "drawing_id": "a181ffbd-b805-4336-ba60-11466669827e",
+                "locked": false,
+                "rotation": 0,
+                "svg": "<svg width=\"28\" height=\"24\"><text font-family=\"TypeWriter\" font-size=\"10.0\" font-weight=\"bold\" fill=\"#dfe1e2\" fill-opacity=\"1.0\">e1 </text></svg>",
+                "x": -196,
+                "y": -26,
+                "z": 2
+            },
+            {
+                "drawing_id": "c4f38d14-f366-4047-99a9-02f6eb8be871",
+                "locked": false,
+                "rotation": 0,
+                "svg": "<svg width=\"28\" height=\"24\"><text font-family=\"TypeWriter\" font-size=\"10.0\" font-weight=\"bold\" fill=\"#dfe1e2\" fill-opacity=\"1.0\">e0 </text></svg>",
+                "x": -195,
+                "y": 99,
+                "z": 2
+            },
+            {
+                "drawing_id": "b8d3fc8b-9e52-4800-aa86-1c380d887ea5",
+                "locked": false,
+                "rotation": 0,
+                "svg": "<svg width=\"28\" height=\"24\"><text font-family=\"TypeWriter\" font-size=\"10.0\" font-weight=\"bold\" fill=\"#dfe1e2\" fill-opacity=\"1.0\">e1 </text></svg>",
+                "x": 266,
+                "y": -22,
+                "z": 2
+            },
+            {
+                "drawing_id": "c326da87-2e45-4e09-b039-14c4b7871475",
+                "locked": false,
+                "rotation": 0,
+                "svg": "<svg width=\"28\" height=\"24\"><text font-family=\"TypeWriter\" font-size=\"10.0\" font-weight=\"bold\" fill=\"#dfe1e2\" fill-opacity=\"1.0\">e0 </text></svg>",
+                "x": 268,
+                "y": 97,
+                "z": 2
+            },
+            {
+                "drawing_id": "76fbac32-a3d4-4b2a-95f9-2dc412e84c19",
+                "locked": false,
+                "rotation": 0,
+                "svg": "<svg width=\"28\" height=\"24\"><text font-family=\"TypeWriter\" font-size=\"10.0\" font-weight=\"bold\" fill=\"#dfe1e2\" fill-opacity=\"1.0\">e1 </text></svg>",
+                "x": -190,
+                "y": 225,
+                "z": 2
+            },
+            {
+                "drawing_id": "f9f0af1f-889f-4ffb-9d7f-1b13946b2e92",
+                "locked": false,
+                "rotation": 0,
+                "svg": "<svg width=\"28\" height=\"24\"><text font-family=\"TypeWriter\" font-size=\"10.0\" font-weight=\"bold\" fill=\"#dfe1e2\" fill-opacity=\"1.0\">e0 </text></svg>",
+                "x": -184,
+                "y": 303,
+                "z": 2
+            },
+            {
+                "drawing_id": "ef7e5627-3183-4b69-84b9-0970c6bcdf7a",
+                "locked": false,
+                "rotation": 0,
+                "svg": "<svg width=\"28\" height=\"24\"><text font-family=\"TypeWriter\" font-size=\"10.0\" font-weight=\"bold\" fill=\"#dfe1e2\" fill-opacity=\"1.0\">e1 </text></svg>",
+                "x": 257,
+                "y": 221,
+                "z": 2
+            },
+            {
+                "drawing_id": "aaed3abf-e0c9-4c16-b95c-8bc0d5a43e94",
+                "locked": false,
+                "rotation": 0,
+                "svg": "<svg width=\"28\" height=\"24\"><text font-family=\"TypeWriter\" font-size=\"10.0\" font-weight=\"bold\" fill=\"#dfe1e2\" fill-opacity=\"1.0\">e0 </text></svg>",
+                "x": 259,
+                "y": 282,
+                "z": 2
+            },
+            {
+                "drawing_id": "cd615e7f-ca26-487d-9f35-c99845b6ba10",
+                "locked": false,
+                "rotation": 0,
+                "svg": "<svg width=\"88\" height=\"24\"><text font-family=\"TypeWriter\" font-size=\"10.0\" font-weight=\"bold\" fill=\"#dfe1e2\" fill-opacity=\"1.0\">8.8.10.0/24 </text></svg>",
+                "x": -187,
+                "y": 37,
+                "z": 2
+            },
+            {
+                "drawing_id": "3c15898d-3254-4b65-94f1-fbab4fd5b46d",
+                "locked": false,
+                "rotation": 0,
+                "svg": "<svg width=\"88\" height=\"24\"><text font-family=\"TypeWriter\" font-size=\"10.0\" font-weight=\"bold\" fill=\"#dfe1e2\" fill-opacity=\"1.0\">8.8.11.0/24 </text></svg>",
+                "x": 197,
+                "y": 42,
+                "z": 2
+            },
+            {
+                "drawing_id": "d6f94c58-04fd-46d9-a974-65ccd84a5941",
+                "locked": false,
+                "rotation": 0,
+                "svg": "<svg width=\"80\" height=\"24\"><text font-family=\"TypeWriter\" font-size=\"10.0\" font-weight=\"bold\" fill=\"#dfe1e2\" fill-opacity=\"1.0\">8.8.8.0/24 </text></svg>",
+                "x": -159,
+                "y": -179,
+                "z": 2
+            },
+            {
+                "drawing_id": "068caabb-e38a-4fe0-bfc5-3e4670b041f3",
+                "locked": false,
+                "rotation": 0,
+                "svg": "<svg width=\"80\" height=\"24\"><text font-family=\"TypeWriter\" font-size=\"10.0\" font-weight=\"bold\" fill=\"#dfe1e2\" fill-opacity=\"1.0\">8.8.9.0/24 </text></svg>",
+                "x": 137,
+                "y": -175,
+                "z": 2
+            },
+            {
+                "drawing_id": "d94dcaf5-edb7-4fb9-b0b2-31640245c4d9",
+                "locked": false,
+                "rotation": 0,
+                "svg": "<svg width=\"24\" height=\"24\"><text font-family=\"TypeWriter\" font-size=\"10.0\" font-weight=\"bold\" fill=\"#dfe1e2\" fill-opacity=\"1.0\">.1 </text></svg>",
+                "x": -51,
+                "y": -189,
+                "z": 2
+            },
+            {
+                "drawing_id": "cbc059e8-69f3-46aa-98e5-3a7311b848dc",
+                "locked": false,
+                "rotation": 0,
+                "svg": "<svg width=\"24\" height=\"24\"><text font-family=\"TypeWriter\" font-size=\"10.0\" font-weight=\"bold\" fill=\"#dfe1e2\" fill-opacity=\"1.0\">.2 </text></svg>",
+                "x": -118,
+                "y": -106,
+                "z": 2
+            },
+            {
+                "drawing_id": "2ce88c4f-86d6-4a74-a0cf-4f890e1c1ffe",
+                "locked": false,
+                "rotation": 0,
+                "svg": "<svg width=\"24\" height=\"24\"><text font-family=\"TypeWriter\" font-size=\"10.0\" font-weight=\"bold\" fill=\"#dfe1e2\" fill-opacity=\"1.0\">.2 </text></svg>",
+                "x": 194,
+                "y": -92,
+                "z": 2
+            },
+            {
+                "drawing_id": "ab7b3d8b-06ad-4c7c-8838-cf32cd70fe5e",
+                "locked": false,
+                "rotation": 0,
+                "svg": "<svg width=\"24\" height=\"24\"><text font-family=\"TypeWriter\" font-size=\"10.0\" font-weight=\"bold\" fill=\"#dfe1e2\" fill-opacity=\"1.0\">.1 </text></svg>",
+                "x": 89,
+                "y": -197,
+                "z": 2
+            },
+            {
+                "drawing_id": "d8c79b79-6a09-4c2e-b384-617554fcfa43",
+                "locked": false,
+                "rotation": 0,
+                "svg": "<svg width=\"43\" height=\"24\"><text font-family=\"TypeWriter\" font-size=\"10.0\" font-weight=\"bold\" fill=\"#dfe1e2\" fill-opacity=\"1.0\">OSPF </text></svg>",
+                "x": 15,
+                "y": -2,
+                "z": 2
+            },
+            {
+                "drawing_id": "f128a35f-2e5e-4988-b1c1-520b1922ac27",
+                "locked": false,
+                "rotation": 0,
+                "svg": "<svg width=\"400.0\" height=\"400.0\"><ellipse cx=\"200\" rx=\"200\" cy=\"200\" ry=\"200\" fill=\"#aa00ff\" fill-opacity=\"1.0\" stroke-width=\"2\" stroke=\"#000000\" /></svg>",
+                "x": -405,
+                "y": 64,
+                "z": 0
+            },
+            {
+                "drawing_id": "6cb129d6-e549-4645-9f1e-e5c725526569",
+                "locked": false,
+                "rotation": 0,
+                "svg": "<svg width=\"400.0\" height=\"400.0\"><ellipse cx=\"200\" rx=\"200\" cy=\"200\" ry=\"200\" fill=\"#00007f\" fill-opacity=\"1.0\" stroke-width=\"2\" stroke=\"#000000\" /></svg>",
+                "x": 102,
+                "y": 67,
+                "z": 0
+            },
+            {
+                "drawing_id": "1bce1364-d604-4120-9334-f1686eae13a9",
+                "locked": false,
+                "rotation": 0,
+                "svg": "<svg width=\"24\" height=\"24\"><text font-family=\"TypeWriter\" font-size=\"10.0\" font-weight=\"bold\" fill=\"#dfe1e2\" fill-opacity=\"1.0\">.1 </text></svg>",
+                "x": -171,
+                "y": -13,
+                "z": 2
+            },
+            {
+                "drawing_id": "6ef9164b-b251-46f0-b340-9c515520269f",
+                "locked": false,
+                "rotation": 0,
+                "svg": "<svg width=\"24\" height=\"24\"><text font-family=\"TypeWriter\" font-size=\"10.0\" font-weight=\"bold\" fill=\"#dfe1e2\" fill-opacity=\"1.0\">.1 </text></svg>",
+                "x": 239,
+                "y": -22,
+                "z": 2
+            },
+            {
+                "drawing_id": "ded28b0c-dd4d-4af4-a915-ee1a31cf1692",
+                "locked": false,
+                "rotation": 0,
+                "svg": "<svg width=\"24\" height=\"24\"><text font-family=\"TypeWriter\" font-size=\"10.0\" font-weight=\"bold\" fill=\"#dfe1e2\" fill-opacity=\"1.0\">.2 </text></svg>",
+                "x": -166,
+                "y": 102,
+                "z": 2
+            },
+            {
+                "drawing_id": "37819c06-3a7e-4928-8480-474da6ab50d6",
+                "locked": false,
+                "rotation": 0,
+                "svg": "<svg width=\"24\" height=\"24\"><text font-family=\"TypeWriter\" font-size=\"10.0\" font-weight=\"bold\" fill=\"#dfe1e2\" fill-opacity=\"1.0\">.2 </text></svg>",
+                "x": 240,
+                "y": 94,
+                "z": 2
+            },
+            {
+                "drawing_id": "0704ca10-c1de-4eb8-ae0f-6ce5401caed7",
+                "locked": false,
+                "rotation": 0,
+                "svg": "<svg width=\"88\" height=\"24\"><text font-family=\"TypeWriter\" font-size=\"10.0\" font-weight=\"bold\" fill=\"#dfe1e2\" fill-opacity=\"1.0\">10.1.1.0/24 </text></svg>",
+                "x": -311,
+                "y": 256,
+                "z": 2
+            },
+            {
+                "drawing_id": "35804b7d-60f2-4f03-94d2-30652b9c655c",
+                "locked": false,
+                "rotation": 0,
+                "svg": "<svg width=\"24\" height=\"24\"><text font-family=\"TypeWriter\" font-size=\"10.0\" font-weight=\"bold\" fill=\"#dfe1e2\" fill-opacity=\"1.0\">.2 </text></svg>",
+                "x": -203,
+                "y": 398,
+                "z": 2
+            },
+            {
+                "drawing_id": "ae27c7f6-5679-4f39-8ef4-723fae387c68",
+                "locked": false,
+                "rotation": 0,
+                "svg": "<svg width=\"24\" height=\"24\"><text font-family=\"TypeWriter\" font-size=\"10.0\" font-weight=\"bold\" fill=\"#dfe1e2\" fill-opacity=\"1.0\">.1 </text></svg>",
+                "x": -158,
+                "y": 221,
+                "z": 2
+            },
+            {
+                "drawing_id": "32d5e10b-dfca-4bd1-8048-ace2d3414f69",
+                "locked": false,
+                "rotation": 0,
+                "svg": "<svg width=\"88\" height=\"24\"><text font-family=\"TypeWriter\" font-size=\"10.0\" font-weight=\"bold\" fill=\"#dfe1e2\" fill-opacity=\"1.0\">10.1.2.0/24 </text></svg>",
+                "x": 314,
+                "y": 254,
+                "z": 2
+            },
+            {
+                "drawing_id": "a2efb4b5-9892-4887-87f8-58fdf97e2cdc",
+                "locked": false,
+                "rotation": 0,
+                "svg": "<svg width=\"24\" height=\"24\"><text font-family=\"TypeWriter\" font-size=\"10.0\" font-weight=\"bold\" fill=\"#dfe1e2\" fill-opacity=\"1.0\">.2 </text></svg>",
+                "x": 286,
+                "y": 391,
+                "z": 2
+            },
+            {
+                "drawing_id": "4c84644f-6ddb-4e12-819f-18c09011d39c",
+                "locked": false,
+                "rotation": 0,
+                "svg": "<svg width=\"24\" height=\"24\"><text font-family=\"TypeWriter\" font-size=\"10.0\" font-weight=\"bold\" fill=\"#dfe1e2\" fill-opacity=\"1.0\">.1 </text></svg>",
+                "x": 313,
+                "y": 222,
+                "z": 2
+            },
+            {
+                "drawing_id": "e7986882-2ad8-4064-a3d8-2e8033d46d1b",
+                "locked": false,
+                "rotation": 0,
+                "svg": "<svg width=\"122\" height=\"24\"><text font-family=\"TypeWriter\" font-size=\"10.0\" font-weight=\"bold\" fill=\"#dfe1e2\" fill-opacity=\"1.0\">CUSTOMER SITE 1 </text></svg>",
+                "x": -156,
+                "y": 256,
+                "z": 2
+            },
+            {
+                "drawing_id": "d359c506-267a-40ea-94d7-6bcae7234ae1",
+                "locked": false,
+                "rotation": 0,
+                "svg": "<svg width=\"122\" height=\"24\"><text font-family=\"TypeWriter\" font-size=\"10.0\" font-weight=\"bold\" fill=\"#dfe1e2\" fill-opacity=\"1.0\">CUSTOMER SITE 2 </text></svg>",
+                "x": 124,
+                "y": 257,
+                "z": 2
+            },
+            {
+                "drawing_id": "1fb62cdc-21e2-42c4-916e-7d280496b4db",
+                "locked": false,
+                "rotation": 0,
+                "svg": "<svg width=\"800.0\" height=\"300.0\"><ellipse cx=\"400\" rx=\"400\" cy=\"150\" ry=\"150\" fill=\"#550000\" fill-opacity=\"1.0\" stroke-width=\"2\" stroke=\"#000000\" /></svg>",
+                "x": -370,
+                "y": -260,
+                "z": 0
+            },
+            {
+                "drawing_id": "a3a4f18e-82c2-4cd9-b11a-16a28fbf996c",
+                "locked": false,
+                "rotation": 0,
+                "svg": "3f62fe66664cc7796b46c5c0d8a71f82.svg",
+                "x": -896,
+                "y": -198,
+                "z": 2
+            },
+            {
+                "drawing_id": "e0efd9a5-96a0-4b86-9a1b-11a9acc4ef06",
+                "locked": false,
+                "rotation": 0,
+                "svg": "<svg width=\"400\" height=\"70\"><rect width=\"400\" height=\"70\" fill=\"#ff5500\" fill-opacity=\"1.0\" stroke-width=\"2\" stroke=\"#ff5500\" /></svg>",
+                "x": -155,
+                "y": 139,
+                "z": 1
+            },
+            {
+                "drawing_id": "23a59f79-8d94-4c18-bbcc-da1840afae41",
+                "locked": false,
+                "rotation": 0,
+                "svg": "<svg width=\"203\" height=\"51\"><text font-family=\"Segoe UI\" font-size=\"24.0\" font-weight=\"bold\" fill=\"#dfe1e2\" fill-opacity=\"1.0\">GRE TUNNEL</text></svg>",
+                "x": -50,
+                "y": 136,
+                "z": 2
+            },
+            {
+                "drawing_id": "0ea2ae66-dce9-49b9-aa3c-6275d938b5c1",
+                "locked": false,
+                "rotation": 0,
+                "svg": "<svg width=\"112\" height=\"24\"><text font-family=\"TypeWriter\" font-size=\"10.0\" font-weight=\"bold\" fill=\"#dfe1e2\" fill-opacity=\"1.0\">192.168.0.0/30 </text></svg>",
+                "x": 0,
+                "y": 181,
+                "z": 2
+            },
+            {
+                "drawing_id": "23ef18fb-e406-43f6-ae15-0c195aa28aad",
+                "locked": false,
+                "rotation": 0,
+                "svg": "<svg width=\"24\" height=\"24\"><text font-family=\"TypeWriter\" font-size=\"10.0\" font-weight=\"bold\" fill=\"#dfe1e2\" fill-opacity=\"1.0\">.1 </text></svg>",
+                "x": -140,
+                "y": 163,
+                "z": 2
+            },
+            {
+                "drawing_id": "45d3c095-fff0-4ee9-a0f2-b61a058d488e",
+                "locked": false,
+                "rotation": 0,
+                "svg": "<svg width=\"24\" height=\"24\"><text font-family=\"TypeWriter\" font-size=\"10.0\" font-weight=\"bold\" fill=\"#dfe1e2\" fill-opacity=\"1.0\">.2 </text></svg>",
+                "x": 216,
+                "y": 167,
+                "z": 2
+            }
+        ],
+        "links": [
+            {
+                "filters": {},
+                "link_id": "ce4ba837-587d-40d8-acd3-77d092c03316",
+                "link_style": {
+                    "color": "#dfe1e2",
+                    "type": 1,
+                    "width": 2
+                },
+                "nodes": [
+                    {
+                        "adapter_number": 0,
+                        "label": {
+                            "rotation": 0,
+                            "style": "font-family: TypeWriter;font-size: 10.0;font-weight: bold;fill: #ffffff;fill-opacity: 1.0;",
+                            "text": "e0",
+                            "x": 83,
+                            "y": 15
+                        },
+                        "node_id": "f1a9349d-cdef-4625-af1a-d66307eccadc",
+                        "port_number": 0
+                    },
+                    {
+                        "adapter_number": 0,
+                        "label": {
+                            "rotation": 0,
+                            "style": "font-family: TypeWriter;font-size: 10.0;font-weight: bold;fill: #ffffff;fill-opacity: 1.0;",
+                            "text": "e0",
+                            "x": -3,
+                            "y": 64
+                        },
+                        "node_id": "0a4485f0-0a3b-4633-ae5e-87e2ce1910f9",
+                        "port_number": 0
+                    }
+                ],
+                "suspend": false
+            },
+            {
+                "filters": {},
+                "link_id": "524db652-53af-4991-92d5-0927cc49aae0",
+                "link_style": {
+                    "color": "#dfe1e2",
+                    "type": 1,
+                    "width": 2
+                },
+                "nodes": [
+                    {
+                        "adapter_number": 1,
+                        "label": {
+                            "rotation": 0,
+                            "style": "font-family: TypeWriter;font-size: 10.0;font-weight: bold;fill: #ffffff;fill-opacity: 1.0;",
+                            "text": "e1",
+                            "x": 84,
+                            "y": 62
+                        },
+                        "node_id": "0a4485f0-0a3b-4633-ae5e-87e2ce1910f9",
+                        "port_number": 0
+                    },
+                    {
+                        "adapter_number": 0,
+                        "label": {
+                            "rotation": 0,
+                            "style": "font-family: TypeWriter;font-size: 10.0;font-weight: bold;fill: #ffffff;fill-opacity: 1.0;",
+                            "text": "e0",
+                            "x": -4,
+                            "y": 17
+                        },
+                        "node_id": "a3026557-cea5-4899-9c2c-35cb4add151d",
+                        "port_number": 0
+                    }
+                ],
+                "suspend": false
+            },
+            {
+                "filters": {},
+                "link_id": "4063347f-1d1d-4082-86b9-bd23254a2e8d",
+                "link_style": {
+                    "color": "#dfe1e2",
+                    "type": 1,
+                    "width": 2
+                },
+                "nodes": [
+                    {
+                        "adapter_number": 0,
+                        "label": {
+                            "rotation": 0,
+                            "style": "font-family: TypeWriter;font-size: 10.0;font-weight: bold;fill: #ffffff;fill-opacity: 1.0;",
+                            "text": "e0",
+                            "x": 31,
+                            "y": -10
+                        },
+                        "node_id": "37432840-e300-43de-b1a7-22df9d6abc33",
+                        "port_number": 0
+                    },
+                    {
+                        "adapter_number": 1,
+                        "label": {
+                            "rotation": 0,
+                            "style": "font-family: TypeWriter;font-size: 10.0;font-weight: bold;fill: #ffffff;fill-opacity: 1.0;",
+                            "text": "e1",
+                            "x": 41,
+                            "y": 89
+                        },
+                        "node_id": "13a843c1-ca7f-4526-8cc2-969706e2d419",
+                        "port_number": 0
+                    }
+                ],
+                "suspend": false
+            },
+            {
+                "filters": {},
+                "link_id": "88c129c5-b011-4667-bdd5-88e7e549073a",
+                "link_style": {
+                    "color": "#dfe1e2",
+                    "type": 1,
+                    "width": 2
+                },
+                "nodes": [
+                    {
+                        "adapter_number": 0,
+                        "label": {
+                            "rotation": 0,
+                            "style": "font-family: TypeWriter;font-size: 10.0;font-weight: bold;fill: #ffffff;fill-opacity: 1.0;",
+                            "text": "e0",
+                            "x": 40,
+                            "y": -9
+                        },
+                        "node_id": "13a843c1-ca7f-4526-8cc2-969706e2d419",
+                        "port_number": 0
+                    },
+                    {
+                        "adapter_number": 1,
+                        "label": {
+                            "rotation": 0,
+                            "style": "font-family: TypeWriter;font-size: 10.0;font-weight: bold;fill: #ffffff;fill-opacity: 1.0;",
+                            "text": "e1",
+                            "x": 39,
+                            "y": 89
+                        },
+                        "node_id": "f1a9349d-cdef-4625-af1a-d66307eccadc",
+                        "port_number": 0
+                    }
+                ],
+                "suspend": false
+            },
+            {
+                "filters": {},
+                "link_id": "2140682c-dfba-4612-8f4d-890803eb9f17",
+                "link_style": {
+                    "color": "#dfe1e2",
+                    "type": 1,
+                    "width": 2
+                },
+                "nodes": [
+                    {
+                        "adapter_number": 0,
+                        "label": {
+                            "rotation": 0,
+                            "style": "font-family: TypeWriter;font-size: 10.0;font-weight: bold;fill: #ffffff;fill-opacity: 1.0;",
+                            "text": "e0",
+                            "x": 38,
+                            "y": -9
+                        },
+                        "node_id": "153d463d-a4cc-4bd4-a125-9f033b7a7801",
+                        "port_number": 0
+                    },
+                    {
+                        "adapter_number": 1,
+                        "label": {
+                            "rotation": 0,
+                            "style": "font-family: TypeWriter;font-size: 10.0;font-weight: bold;fill: #ffffff;fill-opacity: 1.0;",
+                            "text": "e1",
+                            "x": 41,
+                            "y": 89
+                        },
+                        "node_id": "a3026557-cea5-4899-9c2c-35cb4add151d",
+                        "port_number": 0
+                    }
+                ],
+                "suspend": false
+            },
+            {
+                "filters": {},
+                "link_id": "32ae52e5-a9d8-46c2-a115-0a1bd465e85b",
+                "link_style": {
+                    "color": "#dfe1e2",
+                    "type": 1,
+                    "width": 2
+                },
+                "nodes": [
+                    {
+                        "adapter_number": 1,
+                        "label": {
+                            "rotation": 0,
+                            "style": "font-family: TypeWriter;font-size: 10.0;font-weight: bold;fill: #ffffff;fill-opacity: 1.0;",
+                            "text": "e1",
+                            "x": 39,
+                            "y": 89
+                        },
+                        "node_id": "153d463d-a4cc-4bd4-a125-9f033b7a7801",
+                        "port_number": 0
+                    },
+                    {
+                        "adapter_number": 0,
+                        "label": {
+                            "rotation": 0,
+                            "style": "font-family: TypeWriter;font-size: 10.0;font-weight: bold;fill: #ffffff;fill-opacity: 1.0;",
+                            "text": "e0",
+                            "x": 33,
+                            "y": -10
+                        },
+                        "node_id": "defdd1af-9599-400b-878e-7aa0eef97c51",
+                        "port_number": 0
+                    }
+                ],
+                "suspend": false
+            }
+        ],
+        "nodes": [
+            {
+                "compute_id": "local",
+                "console": 5018,
+                "console_auto_start": false,
+                "console_type": "telnet",
+                "custom_adapters": [],
+                "first_port_name": "",
+                "height": 800,
+                "label": {
+                    "rotation": 0,
+                    "style": "font-family: TypeWriter;font-size: 10.0;font-weight: bold;fill: #ffffff;fill-opacity: 1.0;",
+                    "text": "ISP1",
+                    "x": 21,
+                    "y": -25
+                },
+                "locked": false,
+                "name": "ISP1",
+                "node_id": "f1a9349d-cdef-4625-af1a-d66307eccadc",
+                "node_type": "qemu",
+                "port_name_format": "Ethernet{0}",
+                "port_segment_size": 0,
+                "properties": {
+                    "adapter_type": "e1000",
+                    "adapters": 4,
+                    "bios_image": "",
+                    "bios_image_md5sum": null,
+                    "boot_priority": "c",
+                    "cdrom_image": "",
+                    "cdrom_image_md5sum": null,
+                    "cpu_throttling": 0,
+                    "cpus": 1,
+                    "create_config_disk": false,
+                    "hda_disk_image": "vios-adventerprisek9-m.vmdk.SPA.157-3.M3.qcow2",
+                    "hda_disk_image_md5sum": "a395db4f1ac8087b73418625799b725b",
+                    "hda_disk_interface": "ide",
+                    "hdb_disk_image": "",
+                    "hdb_disk_image_md5sum": null,
+                    "hdb_disk_interface": "none",
+                    "hdc_disk_image": "",
+                    "hdc_disk_image_md5sum": null,
+                    "hdc_disk_interface": "none",
+                    "hdd_disk_image": "",
+                    "hdd_disk_image_md5sum": null,
+                    "hdd_disk_interface": "none",
+                    "initrd": "",
+                    "initrd_md5sum": null,
+                    "kernel_command_line": "",
+                    "kernel_image": "",
+                    "kernel_image_md5sum": null,
+                    "legacy_networking": false,
+                    "linked_clone": true,
+                    "mac_address": "0c:dc:53:f7:00:00",
+                    "on_close": "power_off",
+                    "options": "",
+                    "platform": "x86_64",
+                    "process_priority": "normal",
+                    "qemu_path": "/usr/bin/qemu-system-x86_64",
+                    "ram": 2048,
+                    "replicate_network_connection_state": true,
+                    "tpm": false,
+                    "uefi": false,
+                    "usage": ""
+                },
+                "symbol": "router(1).svg",
+                "template_id": "1a2f5764-75ae-448a-ab32-8d9179c9b00a",
+                "width": 800,
+                "x": -244,
+                "y": -105,
+                "z": 1
+            },
+            {
+                "compute_id": "local",
+                "console": 5030,
+                "console_auto_start": false,
+                "console_type": "telnet",
+                "custom_adapters": [],
+                "first_port_name": "",
+                "height": 800,
+                "label": {
+                    "rotation": 0,
+                    "style": "font-family: TypeWriter;font-size: 10.0;font-weight: bold;fill: #ffffff;fill-opacity: 1.0;",
+                    "text": "ISP3",
+                    "x": 21,
+                    "y": -25
+                },
+                "locked": false,
+                "name": "ISP3",
+                "node_id": "a3026557-cea5-4899-9c2c-35cb4add151d",
+                "node_type": "qemu",
+                "port_name_format": "Ethernet{0}",
+                "port_segment_size": 0,
+                "properties": {
+                    "adapter_type": "e1000",
+                    "adapters": 4,
+                    "bios_image": "",
+                    "bios_image_md5sum": null,
+                    "boot_priority": "c",
+                    "cdrom_image": "",
+                    "cdrom_image_md5sum": null,
+                    "cpu_throttling": 0,
+                    "cpus": 1,
+                    "create_config_disk": false,
+                    "hda_disk_image": "vios-adventerprisek9-m.vmdk.SPA.157-3.M3.qcow2",
+                    "hda_disk_image_md5sum": "a395db4f1ac8087b73418625799b725b",
+                    "hda_disk_interface": "ide",
+                    "hdb_disk_image": "",
+                    "hdb_disk_image_md5sum": null,
+                    "hdb_disk_interface": "none",
+                    "hdc_disk_image": "",
+                    "hdc_disk_image_md5sum": null,
+                    "hdc_disk_interface": "none",
+                    "hdd_disk_image": "",
+                    "hdd_disk_image_md5sum": null,
+                    "hdd_disk_interface": "none",
+                    "initrd": "",
+                    "initrd_md5sum": null,
+                    "kernel_command_line": "",
+                    "kernel_image": "",
+                    "kernel_image_md5sum": null,
+                    "legacy_networking": false,
+                    "linked_clone": true,
+                    "mac_address": "0c:fe:1f:ba:00:00",
+                    "on_close": "power_off",
+                    "options": "",
+                    "platform": "x86_64",
+                    "process_priority": "normal",
+                    "qemu_path": "/usr/bin/qemu-system-x86_64",
+                    "ram": 2048,
+                    "replicate_network_connection_state": true,
+                    "tpm": false,
+                    "uefi": false,
+                    "usage": ""
+                },
+                "symbol": "router(1).svg",
+                "template_id": "1a2f5764-75ae-448a-ab32-8d9179c9b00a",
+                "width": 800,
+                "x": 256,
+                "y": -102,
+                "z": 1
+            },
+            {
+                "compute_id": "local",
+                "console": 5032,
+                "console_auto_start": false,
+                "console_type": "telnet",
+                "custom_adapters": [],
+                "first_port_name": "",
+                "height": 800,
+                "label": {
+                    "rotation": 0,
+                    "style": "font-family: TypeWriter;font-size: 10.0;font-weight: bold;fill: #ffffff;fill-opacity: 1.0;",
+                    "text": "ISP2",
+                    "x": 21,
+                    "y": -25
+                },
+                "locked": false,
+                "name": "ISP2",
+                "node_id": "0a4485f0-0a3b-4633-ae5e-87e2ce1910f9",
+                "node_type": "qemu",
+                "port_name_format": "Ethernet{0}",
+                "port_segment_size": 0,
+                "properties": {
+                    "adapter_type": "e1000",
+                    "adapters": 4,
+                    "bios_image": "",
+                    "bios_image_md5sum": null,
+                    "boot_priority": "c",
+                    "cdrom_image": "",
+                    "cdrom_image_md5sum": null,
+                    "cpu_throttling": 0,
+                    "cpus": 1,
+                    "create_config_disk": false,
+                    "hda_disk_image": "vios-adventerprisek9-m.vmdk.SPA.157-3.M3.qcow2",
+                    "hda_disk_image_md5sum": "a395db4f1ac8087b73418625799b725b",
+                    "hda_disk_interface": "ide",
+                    "hdb_disk_image": "",
+                    "hdb_disk_image_md5sum": null,
+                    "hdb_disk_interface": "none",
+                    "hdc_disk_image": "",
+                    "hdc_disk_image_md5sum": null,
+                    "hdc_disk_interface": "none",
+                    "hdd_disk_image": "",
+                    "hdd_disk_image_md5sum": null,
+                    "hdd_disk_interface": "none",
+                    "initrd": "",
+                    "initrd_md5sum": null,
+                    "kernel_command_line": "",
+                    "kernel_image": "",
+                    "kernel_image_md5sum": null,
+                    "legacy_networking": false,
+                    "linked_clone": true,
+                    "mac_address": "0c:ec:a7:5a:00:00",
+                    "on_close": "power_off",
+                    "options": "",
+                    "platform": "x86_64",
+                    "process_priority": "normal",
+                    "qemu_path": "/usr/bin/qemu-system-x86_64",
+                    "ram": 2048,
+                    "replicate_network_connection_state": true,
+                    "tpm": false,
+                    "uefi": false,
+                    "usage": ""
+                },
+                "symbol": "router(1).svg",
+                "template_id": "1a2f5764-75ae-448a-ab32-8d9179c9b00a",
+                "width": 800,
+                "x": -13,
+                "y": -234,
+                "z": 1
+            },
+            {
+                "compute_id": "local",
+                "console": 5034,
+                "console_auto_start": false,
+                "console_type": "telnet",
+                "custom_adapters": [],
+                "first_port_name": null,
+                "height": 59,
+                "label": {
+                    "rotation": 0,
+                    "style": "font-family: TypeWriter;font-size: 10.0;font-weight: bold;fill: #ffffff;fill-opacity: 1.0;",
+                    "text": "PC1",
+                    "x": 16,
+                    "y": -25
+                },
+                "locked": false,
+                "name": "PC1",
+                "node_id": "37432840-e300-43de-b1a7-22df9d6abc33",
+                "node_type": "vpcs",
+                "port_name_format": "Ethernet{0}",
+                "port_segment_size": 0,
+                "properties": {},
+                "symbol": ":/symbols/vpcs_guest.svg",
+                "template_id": "19021f99-e36f-394d-b4a1-8aaa902ab9cc",
+                "width": 65,
+                "x": -232,
+                "y": 330,
+                "z": 1
+            },
+            {
+                "compute_id": "local",
+                "console": 5036,
+                "console_auto_start": false,
+                "console_type": "telnet",
+                "custom_adapters": [],
+                "first_port_name": null,
+                "height": 59,
+                "label": {
+                    "rotation": 0,
+                    "style": "font-family: TypeWriter;font-size: 10.0;font-weight: bold;fill: #ffffff;fill-opacity: 1.0;",
+                    "text": "PC2",
+                    "x": 16,
+                    "y": -25
+                },
+                "locked": false,
+                "name": "PC2",
+                "node_id": "defdd1af-9599-400b-878e-7aa0eef97c51",
+                "node_type": "vpcs",
+                "port_name_format": "Ethernet{0}",
+                "port_segment_size": 0,
+                "properties": {},
+                "symbol": ":/symbols/vpcs_guest.svg",
+                "template_id": "19021f99-e36f-394d-b4a1-8aaa902ab9cc",
+                "width": 65,
+                "x": 266,
+                "y": 319,
+                "z": 1
+            },
+            {
+                "compute_id": "local",
+                "console": 5038,
+                "console_auto_start": false,
+                "console_type": "telnet",
+                "custom_adapters": [],
+                "first_port_name": "",
+                "height": 800,
+                "label": {
+                    "rotation": 0,
+                    "style": "font-family: TypeWriter;font-size: 10.0;font-weight: bold;fill: #ffffff;fill-opacity: 1.0;",
+                    "text": "C2",
+                    "x": 28,
+                    "y": -25
+                },
+                "locked": false,
+                "name": "C2",
+                "node_id": "153d463d-a4cc-4bd4-a125-9f033b7a7801",
+                "node_type": "qemu",
+                "port_name_format": "Ethernet{0}",
+                "port_segment_size": 0,
+                "properties": {
+                    "adapter_type": "e1000",
+                    "adapters": 4,
+                    "bios_image": "",
+                    "bios_image_md5sum": null,
+                    "boot_priority": "c",
+                    "cdrom_image": "",
+                    "cdrom_image_md5sum": null,
+                    "cpu_throttling": 0,
+                    "cpus": 1,
+                    "create_config_disk": false,
+                    "hda_disk_image": "vios-adventerprisek9-m.vmdk.SPA.157-3.M3.qcow2",
+                    "hda_disk_image_md5sum": "a395db4f1ac8087b73418625799b725b",
+                    "hda_disk_interface": "ide",
+                    "hdb_disk_image": "",
+                    "hdb_disk_image_md5sum": null,
+                    "hdb_disk_interface": "none",
+                    "hdc_disk_image": "",
+                    "hdc_disk_image_md5sum": null,
+                    "hdc_disk_interface": "none",
+                    "hdd_disk_image": "",
+                    "hdd_disk_image_md5sum": null,
+                    "hdd_disk_interface": "none",
+                    "initrd": "",
+                    "initrd_md5sum": null,
+                    "kernel_command_line": "",
+                    "kernel_image": "",
+                    "kernel_image_md5sum": null,
+                    "legacy_networking": false,
+                    "linked_clone": true,
+                    "mac_address": "0c:0a:c3:3e:00:00",
+                    "on_close": "power_off",
+                    "options": "",
+                    "platform": "x86_64",
+                    "process_priority": "normal",
+                    "qemu_path": "/usr/bin/qemu-system-x86_64",
+                    "ram": 2048,
+                    "replicate_network_connection_state": true,
+                    "tpm": false,
+                    "uefi": false,
+                    "usage": ""
+                },
+                "symbol": "router(1).svg",
+                "template_id": "1a2f5764-75ae-448a-ab32-8d9179c9b00a",
+                "width": 800,
+                "x": 256,
+                "y": 142,
+                "z": 1
+            },
+            {
+                "compute_id": "local",
+                "console": 5040,
+                "console_auto_start": false,
+                "console_type": "telnet",
+                "custom_adapters": [],
+                "first_port_name": "",
+                "height": 800,
+                "label": {
+                    "rotation": 0,
+                    "style": "font-family: TypeWriter;font-size: 10.0;font-weight: bold;fill: #ffffff;fill-opacity: 1.0;",
+                    "text": "C1",
+                    "x": 28,
+                    "y": -25
+                },
+                "locked": false,
+                "name": "C1",
+                "node_id": "13a843c1-ca7f-4526-8cc2-969706e2d419",
+                "node_type": "qemu",
+                "port_name_format": "Ethernet{0}",
+                "port_segment_size": 0,
+                "properties": {
+                    "adapter_type": "e1000",
+                    "adapters": 4,
+                    "bios_image": "",
+                    "bios_image_md5sum": null,
+                    "boot_priority": "c",
+                    "cdrom_image": "",
+                    "cdrom_image_md5sum": null,
+                    "cpu_throttling": 0,
+                    "cpus": 1,
+                    "create_config_disk": false,
+                    "hda_disk_image": "vios-adventerprisek9-m.vmdk.SPA.157-3.M3.qcow2",
+                    "hda_disk_image_md5sum": "a395db4f1ac8087b73418625799b725b",
+                    "hda_disk_interface": "ide",
+                    "hdb_disk_image": "",
+                    "hdb_disk_image_md5sum": null,
+                    "hdb_disk_interface": "none",
+                    "hdc_disk_image": "",
+                    "hdc_disk_image_md5sum": null,
+                    "hdc_disk_interface": "none",
+                    "hdd_disk_image": "",
+                    "hdd_disk_image_md5sum": null,
+                    "hdd_disk_interface": "none",
+                    "initrd": "",
+                    "initrd_md5sum": null,
+                    "kernel_command_line": "",
+                    "kernel_image": "",
+                    "kernel_image_md5sum": null,
+                    "legacy_networking": false,
+                    "linked_clone": true,
+                    "mac_address": "0c:36:c7:fd:00:00",
+                    "on_close": "power_off",
+                    "options": "",
+                    "platform": "x86_64",
+                    "process_priority": "normal",
+                    "qemu_path": "/usr/bin/qemu-system-x86_64",
+                    "ram": 2048,
+                    "replicate_network_connection_state": true,
+                    "tpm": false,
+                    "uefi": false,
+                    "usage": ""
+                },
+                "symbol": "router(1).svg",
+                "template_id": "1a2f5764-75ae-448a-ab32-8d9179c9b00a",
+                "width": 800,
+                "x": -242,
+                "y": 142,
+                "z": 1
+            }
+        ]
+    },
+    "type": "topology",
+    "variables": null,
+    "version": "2.2.61",
+    "zoom": 84
+}

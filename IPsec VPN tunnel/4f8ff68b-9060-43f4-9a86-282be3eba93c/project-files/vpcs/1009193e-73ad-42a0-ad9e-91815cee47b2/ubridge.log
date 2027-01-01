@@ -1,0 +1,8 @@
+uBridge version 1.2.3 running with libpcap version 1.10.6 (64-bit time_t, with TPACKET_V3)
+Hypervisor TCP control server started (IP 0.0.0.0 port 32977).
+UDP tunnel connecting from local port 20149 to IPv4 address 127.0.0.1 on port 20148
+UDP tunnel connecting from local port 20042 to IPv4 address 127.0.0.1 on port 20043
+Source NIO listener thread for VPCS-37432840-e300-43de-b1a7-22df9d6abc33 has started
+Destination NIO listener thread for VPCS-37432840-e300-43de-b1a7-22df9d6abc33 has started
+recv: Connection refused
+recv: Connection refused

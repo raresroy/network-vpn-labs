@@ -1,0 +1,10 @@
+uBridge version 1.2.3 running with libpcap version 1.10.6 (64-bit time_t, with TPACKET_V3)
+Hypervisor TCP control server started (IP 0.0.0.0 port 41935).
+UDP tunnel connecting from local port 20189 to IPv4 address 127.0.0.1 on port 20188
+UDP tunnel connecting from local port 20168 to IPv4 address 127.0.0.1 on port 20169
+Source NIO listener thread for QEMU-ea15c6ad-e266-4489-9b00-384233cb06b2-0 has started
+Destination NIO listener thread for QEMU-ea15c6ad-e266-4489-9b00-384233cb06b2-0 has started
+UDP tunnel connecting from local port 20191 to IPv4 address 127.0.0.1 on port 20190
+UDP tunnel connecting from local port 20175 to IPv4 address 127.0.0.1 on port 20174
+Source NIO listener thread for QEMU-ea15c6ad-e266-4489-9b00-384233cb06b2-1 has started
+Destination NIO listener thread for QEMU-ea15c6ad-e266-4489-9b00-384233cb06b2-1 has started
